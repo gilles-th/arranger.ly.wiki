@@ -1,4 +1,5 @@
 Welcome to the arranger.ly wiki.
+
 For the moment, the project is focused on translating arranger.ly's help from French into English.
 This is the file :
   arranger.ly/arrangerDoc-sources/arrangerDoc-en.tex
