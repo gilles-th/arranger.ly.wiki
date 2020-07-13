@@ -30,5 +30,5 @@ Je marque ci-dessous quelle section est en train d'être traduite.
 
 - Partie allant    
   de : "agencement d'éléments musicaux"  
-  jusqu'à "gérer les Voix (ajout, extraction)  
+  jusqu'à "gérer les Voix (ajout, extraction)"   
   (Gilles)
