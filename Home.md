@@ -23,7 +23,7 @@ Si vous voulez participer à cette traduction, envoyez moi un message à :
  
 en me disant quelle partie du document vous envisagez de traduire.   
 Le plus simple ensuite, est de m'envoyer le fichier modifié par e-mail. Je me charge de reconstituer le fichier final.  
-Je marque ci-dessous quelle section est en train d'être traduite
+Je marque ci-dessous quelle section est en train d'être traduite.
 
 *************************
 # En cours de traduction :
