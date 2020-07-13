@@ -1,1 +1,1 @@
-Welcome to the arranger.ly wiki
+Welcome to the arranger.ly wiki.
