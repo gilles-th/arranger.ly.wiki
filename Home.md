@@ -27,8 +27,19 @@ Je marque ci-dessous quelle section est en train d'être traduite.
 
 *************************
 # En cours de traduction :
-
+- Partie allant  
+  de : "Les fonctions de copier-coller"  
+  à  : "agencement d'éléments musicaux"  
+  (Gilles)  
+ 
+# Parties traduites
+- Partie allant  
+  de    : du début   
+  à     : "example 1"    
+  (Jean-Abou-Samra)  
+  Ok - github mis à jour
 - Partie allant    
   de : "agencement d'éléments musicaux"  
-  jusqu'à "gérer les Voix (ajout, extraction)"   
-  (Gilles)
+  à  : "gérer les Voix (ajout, extraction)"   
+  (Gilles)  
+  Ok - github mis à jour
