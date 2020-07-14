@@ -11,7 +11,7 @@ If you want to participate in this translation, please send me a message to :
 
 and tell me which part of the document you plan to translate.
 The easiest thing to do then is to send me the modified file by e-mail. I'll take care of reconstructing the final file.  
-I mark below which section is being translated
+I mark below which section is being translated (In French)
 
 **French**  
 Pour le moment, le projet se focalise sur la traduction de l'aide de arranger.ly du français en anglais.  
