@@ -35,7 +35,7 @@ Je marque ci-dessous quelle section est en train d'être traduite.
 # Parties traduites
 - Partie allant  
   de    : du début   
-  à     : "example 1"    
+  à     : "exemple 1"    
   (Jean-Abou-Samra)  
   Ok - github mis à jour
 - Partie allant    
