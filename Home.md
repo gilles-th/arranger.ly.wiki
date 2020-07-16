@@ -28,7 +28,7 @@ Je marque ci-dessous quelle section est en train d'être traduite.
 *************************
 # En cours de traduction :
 - Partie allant  
-  de : "gérer les Voix (ajout, extraction)"  
+  de : "Gérer les Voix (ajout, extraction)"  
   à  : "Gérer les accords"  
   (Gilles)  
  
@@ -40,11 +40,11 @@ Je marque ci-dessous quelle section est en train d'être traduite.
   Ok - github mis à jour
 - Partie allant  
   de : "Les fonctions de copier-coller"  
-  à  : "agencement d'éléments musicaux"  
+  à  : "Agencement d'éléments musicaux"  
   (Gilles)  
   Ok - github mis à jour
 - Partie allant    
-  de : "agencement d'éléments musicaux"  
-  à  : "gérer les Voix (ajout, extraction)"   
+  de : "Agencement d'éléments musicaux"  
+  à  : "Gérer les Voix (ajout, extraction)"   
   (Gilles)  
   Ok - github mis à jour
