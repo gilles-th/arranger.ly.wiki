@@ -26,10 +26,10 @@ Le plus simple ensuite, est de m'envoyer le fichier modifié par e-mail. Je me c
 Je marque ci-dessous quelle section est en train d'être traduite.
 
 *************************
-# En cours de traduction :
+# En cours de traduction : 
 - Partie allant  
-  de : "Gérer les Voix (ajout, extraction)"  
-  à  : "Gérer les accords"  
+  de : "Gérer les accords" 
+  à  : "Gérer les hauteurs des notes"  
   (Gilles)  
  
 # Parties traduites
@@ -46,5 +46,10 @@ Je marque ci-dessous quelle section est en train d'être traduite.
 - Partie allant    
   de : "Agencement d'éléments musicaux"  
   à  : "Gérer les Voix (ajout, extraction)"   
+  (Gilles)  
+  Ok - github mis à jour
+- Partie allant  
+  de : "Gérer les Voix (ajout, extraction)"  
+  à  : "Gérer les accords"  
   (Gilles)  
   Ok - github mis à jour
