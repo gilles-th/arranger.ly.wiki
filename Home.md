@@ -28,8 +28,8 @@ Je marque ci-dessous quelle section est en train d'être traduite.
 *************************
 # En cours de traduction : 
 - Partie allant  
-  de : "Gérer les accords" 
-  à  : "Gérer les hauteurs des notes"  
+  de : "Gérer les accords"  
+  à  : "Gérer les hauteurs des notes"   
   (Gilles)  
  
 # Parties traduites
