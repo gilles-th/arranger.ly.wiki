@@ -28,7 +28,7 @@ Je marque ci-dessous quelle section est en train d'être traduite.
 *************************
 # En cours de traduction : 
 - Partie allant  
-  de : "Gérer les accords"  
+  de : "Gérer accords et voix ensemble"  
   à  : "Gérer les hauteurs des notes"   
   (Gilles)  
  
@@ -52,4 +52,9 @@ Je marque ci-dessous quelle section est en train d'être traduite.
   de : "Gérer les Voix (ajout, extraction)"  
   à  : "Gérer les accords"  
   (Gilles)  
-  Ok - github mis à jour
+  Ok - github mis à jour  
+- Partie allant  
+  de : "Gérer les accords"  
+  à  : "Gérer accords et voix ensemble"   
+  (Gilles)  
+  Ok - github mis à jour  
