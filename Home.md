@@ -28,8 +28,8 @@ Je marque ci-dessous quelle section est en train d'être traduite.
 *************************
 # En cours de traduction : 
 - Partie allant  
-  de : "Gérer les hauteurs des notes"   
-  à  : "Utiliser des «patterns»"   
+  de : "Utiliser des «patterns»"
+  à  : "Ajouter du texte et des citations"   
   (Gilles)  
  
 # Parties traduites
