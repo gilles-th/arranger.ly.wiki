@@ -28,7 +28,7 @@ Je marque ci-dessous quelle section est en train d'être traduite.
 *************************
 # En cours de traduction : 
 - Partie allant  
-  de : "Utiliser des «patterns»"
+  de : "Utiliser des «patterns»"   
   à  : "Ajouter du texte et des citations"   
   (Gilles)  
  
