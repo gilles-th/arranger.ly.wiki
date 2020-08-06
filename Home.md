@@ -74,4 +74,4 @@ Je marque ci-dessous quelle section est en train d'être traduite.
   à  : "Utiliser des «patterns»"   
   (Gilles)  
   
-  Ok - github mis à jour
+  Ok - github mis à jour  
