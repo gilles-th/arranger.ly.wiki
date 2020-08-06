@@ -67,7 +67,7 @@ Je marque ci-dessous quelle section est en train d'être traduite.
 - Partie allant  
   de    : "exemple 1"  
   à     : Fin 1ère partie.    
-  (Jean-Abou-Samra)  
+  (Jean-Abou-Samra)   
  *et*  
 - Partie allant  
   de : "Gérer les hauteurs des notes"   
