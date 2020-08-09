@@ -37,6 +37,7 @@ Je marque ci-dessous quelle section est en train d'être traduite.
   de : "Utiliser des «patterns»"   
   à  : "Ajouter du texte et des citations"   
   (Gilles)   
+  Ok - github mis à jour   
   
 - Partie allant  
   de  : "exemple 1"  
