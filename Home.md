@@ -28,8 +28,8 @@ Je marque ci-dessous quelle section est en train d'être traduite.
 *************************
 # En cours de traduction : 
 - Partie allant  
-  de : "Utiliser des «patterns»"   
-  à  : "Ajouter du texte et des citations"   
+  de : "Ajouter du texte et des citations"   
+  à  : "Ajouter des nuances"  
   (Gilles)  
  
 # Parties traduites (les plus récentes en haut)
@@ -37,6 +37,7 @@ Je marque ci-dessous quelle section est en train d'être traduite.
   de : "Utiliser des «patterns»"   
   à  : "Ajouter du texte et des citations"   
   (Gilles)   
+  
 - Partie allant  
   de  : "exemple 1"  
   à   : Fin 1ère partie.    
