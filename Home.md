@@ -32,42 +32,15 @@ Je marque ci-dessous quelle section est en train d'être traduite.
   à  : "Ajouter du texte et des citations"   
   (Gilles)  
  
-# Parties traduites
+# Parties traduites (les plus récentes en haut)
 - Partie allant  
-  de    : du début   
-  à     : "exemple 1"    
-  (Jean-Abou-Samra)  
-  Ok - github mis à jour
+  de : "Utiliser des «patterns»"   
+  à  : "Ajouter du texte et des citations"   
+  (Gilles)   
 - Partie allant  
-  de : "Les fonctions de copier-coller"  
-  à  : "Agencement d'éléments musicaux"  
-  (Gilles)  
-  Ok - github mis à jour
-- Partie allant    
-  de : "Agencement d'éléments musicaux"  
-  à  : "Gérer les Voix (ajout, extraction)"   
-  (Gilles)  
-  Ok - github mis à jour
-- Partie allant  
-  de : "Gérer les Voix (ajout, extraction)"  
-  à  : "Gérer les accords"  
-  (Gilles)  
-  Ok - github mis à jour  
-- Partie allant  
-  de : "Gérer les accords"  
-  à  : "Gérer accords et voix ensemble"   
-  (Gilles)  
-  Ok - github mis à jour  
-- Partie allant  
-  de : "Gérer accords et voix ensemble"  
-  à  : "Gérer les hauteurs des notes"   
-  (Gilles)  
-  Ok - github mis à jour
-
-- Partie allant  
-  de    : "exemple 1"  
-  à     : Fin 1ère partie.    
-  (Jean-Abou-Samra)   
+  de  : "exemple 1"  
+  à   : Fin 1ère partie.    
+  (Jean-Abou-Samra)    
 ### et  
 - Partie allant  
   de : "Gérer les hauteurs des notes"   
@@ -75,3 +48,40 @@ Je marque ci-dessous quelle section est en train d'être traduite.
   (Gilles)  
   
   Ok - github mis à jour  
+
+- Partie allant  
+  de : "Gérer accords et voix ensemble"  
+  à  : "Gérer les hauteurs des notes"   
+  (Gilles)  
+  Ok - github mis à jour   
+- Partie allant  
+  de : "Gérer les accords"  
+  à  : "Gérer accords et voix ensemble"   
+  (Gilles)   
+  Ok - github mis à jour   
+- Partie allant  
+  de : "Gérer les Voix (ajout, extraction)"  
+  à  : "Gérer les accords"  
+  (Gilles)   
+  Ok - github mis à jour  
+- Partie allant    
+  de : "Agencement d'éléments musicaux"  
+  à  : "Gérer les Voix (ajout, extraction)"   
+  (Gilles)  
+  Ok - github mis à jour  
+- Partie allant  
+  de : "Les fonctions de copier-coller"  
+  à  : "Agencement d'éléments musicaux"  
+  (Gilles)  
+  Ok - github mis à jour   
+- Partie allant  
+  de    : du début   
+  à     : "exemple 1"    
+  (Jean-Abou-Samra)  
+  Ok - github mis à jour  
+
+
+
+
+
+
