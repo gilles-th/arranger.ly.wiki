@@ -28,11 +28,17 @@ Je marque ci-dessous quelle section est en train d'être traduite.
 *************************
 # En cours de traduction : 
 - Partie allant  
-  de : "Ajouter des nuances"   
-  à  :  "Gérer les indications de tempos"   
+  de : "Gérer les indications de tempos"   
+  à  :  "Manipuler les listes"   
   (Gilles)  
  
 # Parties traduites (les plus récentes en haut)
+- Partie allant  
+  de : "Ajouter des nuances"   
+  à  :  "Gérer les indications de tempos"   
+  (Gilles)  
+  Ok - github mis à jour   
+ 
 - Partie allant  
   de : "Ajouter du texte et des citations"   
   à  : "Ajouter des nuances"  
