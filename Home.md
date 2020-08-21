@@ -28,11 +28,16 @@ Je marque ci-dessous quelle section est en train d'être traduite.
 *************************
 # En cours de traduction : 
 - Partie allant  
-  de : "Gérer les indications de tempos"   
-  à  :  "Manipuler les listes"   
-  (Gilles)  
+  de : "Manipuler les listes"   
+  à  : "Fonctions diverses"  
+  (Gilles)   
  
 # Parties traduites (les plus récentes en haut)
+- Partie allant  
+  de : "Gérer les indications de tempos"   
+  à  :  "Manipuler les listes"   
+  (Gilles)
+  Ok - github mis à jour     
 - Partie allant  
   de : "Ajouter des nuances"   
   à  :  "Gérer les indications de tempos"   
