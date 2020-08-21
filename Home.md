@@ -36,7 +36,7 @@ Je marque ci-dessous quelle section est en train d'être traduite.
 - Partie allant  
   de : "Gérer les indications de tempos"   
   à  :  "Manipuler les listes"   
-  (Gilles)
+  (Gilles)  
   Ok - github mis à jour     
 - Partie allant  
   de : "Ajouter des nuances"   
