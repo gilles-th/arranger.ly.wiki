@@ -28,7 +28,7 @@ Je marque ci-dessous quelle section est en train d'être traduite.
 *************************
 # En cours de traduction : 
 - Partie allant  
-  de : "Fonctions diverses"
+  de : "Fonctions diverses"   
   à  : "Compiler une portion de score"  
   (Gilles)   
  
