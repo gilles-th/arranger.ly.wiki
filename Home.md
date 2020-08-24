@@ -28,11 +28,16 @@ Je marque ci-dessous quelle section est en train d'être traduite.
 *************************
 # En cours de traduction : 
 - Partie allant  
-  de : "Fonctions diverses"   
-  à  : "Compiler une portion de score"  
+  de : "addendum1"   
+  à  : "addendum2"  
   (Gilles)   
  
 # Parties traduites (les plus récentes en haut)
+- Partie allant  
+  de : "Fonctions diverses"   
+  à  : "addendum 1"  
+  (Gilles)   
+  Ok - github mis à jour    
 - Partie allant  
   de : "Manipuler les listes"   
   à  : "Fonctions diverses"  
