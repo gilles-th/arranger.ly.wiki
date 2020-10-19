@@ -1,8 +1,8 @@
-Welcome to the arranger.ly wiki.
+Welcome to the arranger.ly wiki.  
 The traduction of the arranger.ly's help was completed the Y/M/D = 2020/10/19
 
 
-Old message :
+Old messages:  
 **English**  
 For the moment, the project is focused on translating arranger.ly's help from French into English.
 This is the file :  
