@@ -1,6 +1,8 @@
 Welcome to the arranger.ly wiki.
+The traduction of the arranger.ly's help was completed the Y/M/D = 2020/10/19
 
 
+Old message :
 **English**  
 For the moment, the project is focused on translating arranger.ly's help from French into English.
 This is the file :  
@@ -27,12 +29,12 @@ Je marque ci-dessous quelle section est en train d'être traduite.
 
 *************************
 # En cours de traduction : 
+FIN DE LA TRADUCTION
+# Parties traduites (les plus récentes en haut)
 - Partie allant  
   de : "addendum1"   
-  à  : "addendum2"  
+  à  : "addendum3 (fin)"  
   (Gilles)   
- 
-# Parties traduites (les plus récentes en haut)
 - Partie allant  
   de : "Fonctions diverses"   
   à  : "addendum 1"  
